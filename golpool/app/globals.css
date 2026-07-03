@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+body {
+  @apply bg-pitch text-chalk font-body;
+}
+
+.scoreboard-number {
+  @apply font-mono tabular-nums;
+}
